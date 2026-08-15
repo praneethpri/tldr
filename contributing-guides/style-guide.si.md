@@ -89,24 +89,23 @@ tldr --render ගොනුව/වෙත/tldr_page.md
 
 ### Platform අතර වෙනස්කම්
 
-If you are afraid the commands may differ between platforms or operating systems (e.g. Windows vs macOS),
-most [tldr pages clients](https://github.com/tldr-pages/tldr/wiki/Clients) will choose the most suitable version of the command to be displayed to the end user.
+මෙහෙයුම් පද්ධති අතර, විධාන වල වෙනස්කම් ඇත යයි ඔබට හැඟේ නම්, (උදා:- Windows හෝ macOS) 
+බොහෝ [tldr pages clients](https://github.com/tldr-pages/tldr/wiki/Clients) විසින් වඩාත්ම සුදුසු හා ගැලපෙන අනුවාදය, අවසන් පරිශීලකයා වෙත පෙන්වනු ඇත.
 
-In this case, the information of the Windows version of `cd` (stored in `pages/windows/cd.md`) will be displayed by default to Windows users, and a generic/common version (stored in `pages/common/cd.md`)
-will be displayed for Linux, macOS, and other platform users.
+මෙවැනි අවස්ථාවක, Windows අනුවාදයේ `cd ` විධානයේ තොරතුරු (`pages/windows/cd.md` හි ගබඩා කොට ඇති) Windows පරිශීලකයන් වෙත සාමාන්‍යයෙන් පෙන්වනු ලබයි. Linux, macOS හෝ වෙනත් පද්ධති පරිශීලකයන් සඳහා generic/common හි ඇති තොරතුරු පෙන්වනු ලබයි.
 
-Try to match the page filename with the invoked command. Do not use the project name if possible. The goal is to be as transparent as possible to the user when they are curious of a command.
+හැකි සෑම විටම ගොනු නාමය හා විධාන නාමය ගැලපීමට උත්සාහ කරන්න. ව්‍යාපෘති නාමය භාවිතයෙන් වැලකීමට උපරිම උත්සාහ කරන්න. මෙහි බලාපොරොත්තුව වන්නේ, පරිශීලකයාට උපරිම විනිවිද භාවයෙන් යුතුව පහසුවෙන් විධානය භාවිතා කල හැකි වන ලෙසට සැකසීමයි.
 
 ### අන්වර්ථ නාම (aliases)
 
-If a command can be called with alternative names (like `vim` can be called by `vi`), alias pages can be created to point the user to the original command name.
+විධානයක්, අන්වර්ථ නාම වලින් භාවිත කල හැකි නම් (`vim` යන්න `vi` ලෙස භාවිතය), අන්වර්ථ නාම පිටු, මුල් විධානය ඇති පිටු වෙතට පරිශීලකයාව යොමු කල හැකිය.
 
 ```md
-# command_name
+# විධානයේ_නම
 
-> This command is an alias of `original-command-name`.
+> මෙම විධානය  `original-command-name` සඳහා අන්වර්ථ නාමයක් වේ.
 
-- View documentation for the original command:
+- මුල් විධානය සඳහා ලේඛනය බලන්න:
 
 `tldr original_command_name`
 ```
@@ -116,15 +115,15 @@ If a command can be called with alternative names (like `vim` can be called by `
 ```md
 # vi
 
-> This command is an alias of `vim`.
+> මෙම විධානය `vim` සඳහා අන්වර්ථ නාමයක් වේ.
 
-- View documentation for the original command:
+- මුල් විධානය සඳහා ලේඛනය බලන්න:
 
 `tldr vim`
 
 ```
 
-- Pre-translated alias page templates can be found [here](https://github.com/tldr-pages/tldr/blob/main/contributing-guides/translation-templates/alias-pages.md).
+- පෙර පරිවර්තිත අන්වර්ථ නාම සහිත සැකිලි (templates) [මෙහි](https://github.com/tldr-pages/tldr/blob/main/contributing-guides/translation-templates/alias-pages.md) සොයාගත හැකිය.
 
 ### ව්‍යකුලතා මග හැරීම (Disambiguations)
 
