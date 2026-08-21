@@ -147,16 +147,16 @@ tldr --render ගොනුව/වෙත/tldr_page.md
 
 ### විධාන කාණ්ඩ කිරීම
 
-Sometimes commands are meant to be used in combination with other commands. In these cases it makes sense to move them on the same page.
+ඇතැම් විධාන අනෙකුත් විධාන සමග එකතුව භාවිත කිරීමටම සකසා ඇත. එවිට ඒවා එකම පිටුවකට යෙදීම ඥාණාන්විත වේ.
 
-For example `adb disconnect` has a single way using it, but `adb` is expansive enough that it doesn't fit in the main page. Normally, `adb disconnect` is used in combination with `adb pair` and `adb connect`, thus it makes sense to group these together into a single page. For example:
+උදාහරණයක් වශයෙන් `adb disconnect` එක් ආකාරයකින්  භාවිතයට සකසා ඇතත්, `adb` යන්න තනි පිටුවකින් දැක්විය නොහැකි තරම් විශාල එකකි. සාමාන්‍යයෙන් `adb disconnect` යන්න `adb pair` සහ `adb connect` යන විධාන සමග සංයෝජනයකින් යුතුව භාවිත වන බැවින්, එවිට එම විධාන කණ්ඩායම් කොට එකම පිටුවකට යෙදීම සුදුසු වේ. උදාහරණ වශයෙන්:
 
 ```md
 # adb disconnect
 
-> The examples for this command have been moved together with `adb connect`.
+> මෙම විධානය සඳහා උදාහරණ `adb connect` සමග දක්වා ඇත.
 
-- View documentation for `adb disconnect`:
+- `adb disconnect` සඳහා ලේඛනය බලන්න:
 
 `tldr adb connect`
 ```
