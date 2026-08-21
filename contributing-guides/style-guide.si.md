@@ -125,22 +125,22 @@ tldr --render ගොනුව/වෙත/tldr_page.md
 
 - පෙර පරිවර්තිත අන්වර්ථ නාම සහිත සැකිලි (templates) [මෙහි](https://github.com/tldr-pages/tldr/blob/main/contributing-guides/translation-templates/alias-pages.md) සොයාගත හැකිය.
 
-### ව්‍යකුලතා මග හැරීම (Disambiguations)
+### ව්‍යාකූලතාහරණය (Disambiguations)
 
-If there is a name collision between page names on the same platform, disambiguation pages can be used to direct users to different pages. Name the colliding pages with a dot and an appropriate suffix. Numbers starting from 1 can be used if no other suffix is appropriate. If the colliding page is an acronym, direct the user to a page with the name expanded.
+එකම platform එකෙහි, නම් අතර ගැටීමක් පවතී නම්, ව්‍යාකූලතාවයන් මග හැරීමේ පිටු (Disambiguation Pages) භාවිතයෙන් පරිශීලකයන් වෙනත් පිටු වෙත හරවා යැවීම සිදු කල හැක. එම ගැටීම් පවතින පිටු සඳහා තිතක් තැබීමෙන් පසුව, ගැලපෙන වචනයක් පිටුපසින් යෙදිය යුතුය. පිටුපසින් යෙදීමට වචනයක් නොමැත්තේ නම්, අංක 1 යෙදිය හැක. එම ගැටීම් පවතින නම කෙටි යෙදුමක් (Acronym) නම්, එහි දීර්ඝ නාමය වෙත පරිශීලකයා යොමු කරන්න.
 
-In the following case `just.md` is the filename of the disambiguation page while `just.1.md` and `just.js.md` refer to the actual pages:
+පහත දැක්වෙන අන්දමේ `just.md` පිටුව ව්‍යාකූලතාවය මග හැරීම සඳහා ද  `just.1.md` සහ `just.js.md` පිටු සත්‍ය වශයෙන්ම විධාන දැක්වීම සඳහාද භාවිත කෙරේ.
 
 ```md
 # just
 
-> `just` can refer to multiple commands with the same name.
+> `just` යන්න, එවැනි සමාන නම් ඇති විධාන කිහිපයක් හැඳින්වීමට භාවිතා කෙරේ.
 
-- View documentation for the command runner:
+- command runner හි ලේඛනය බැලීමට:
 
 `tldr just.1`
 
-- View documentation for the V8 JavaScript runtime:
+- V8 JavaScript runtime හි ලේඛනය බැලීමට:
 
 `tldr just.js`
 ```
