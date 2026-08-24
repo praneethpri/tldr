@@ -163,9 +163,9 @@ tldr --render ගොනුව/වෙත/tldr_page.md
 
 ## සාමාන්‍ය ලිවීම්
 
-### Emphasis
+### අවධාරණය කිරීම්
 
-Do not use *italics*, **boldface** or any other text styling on the pages. These are reserved for client emphasis of placeholders.
+*italics*, **boldface** හෝ වෙනත් හැඩගැන්වීම් ආකාර යෙදීමෙන් වලකින්න. These are reserved for client emphasis of placeholders.
 
 ### Imperative Mood
 
@@ -179,36 +179,36 @@ When writing descriptions for command examples, **check for any grammatical erro
 - `Let's go to the specified directory!`
 - `Directory change` (use the active form instead of passive, if possible)
 
-For instance, instead of `Listing all files:`, use the following:
+උදාහරණ වශයෙන් `සියලුම ගොනු පෙළ දැක්වීම` වෙනුවට, පහත දැක්වෙන ලෙස යොදන්න:
 
 ```md
-- List all files:
+- සියලුම ගොනු පෙළ දක්වන්න:
 
  `ls`
 ```
 
-### Serial Comma
+### අනුක්‍රමික කොමාව
 
-- When declaring a list of 3 or more items,
-use a [serial comma](https://en.wikipedia.org/wiki/Serial_comma),
-also known as the Oxford comma,
-since omitting it can create ambiguity.
+- අයිතම 3 ක් හෝ ඊට වැඩි ගණනක් ප්‍රකාශ කරන විට,
+ඔක්ස්ෆර්ඩ් කොමාව ලෙසද හැඳින්වෙන,
+[අනුක්‍රමික කොමාව](https://en.wikipedia.org/wiki/Serial_comma),
+යොදන්න. එසේ නොයෙදීම ව්‍යාකූලතාවයන්ට හේතු කාරක වේ.
 
-> Delete the Git branches, tags and remotes.
+> Git branches, tags සහ remotes මකා දමන්න.
 
-The example above does not use a serial comma, so this could mean one of two things:
+ඉහත උදාහරණය අනුක්‍රමික කොමාවක් භාවිත නොකරන බැවින්, පහත දැක්වෙන අවස්ථා දෙකෙන් එකක් විය හැකිය.
 
-- Delete the Git branches named `tags` and `remotes`.
-- Delete all of the following: Git branches, Git tags, and Git remotes.
+- `tags` හා `remotes` යන නමින් ඇති Git branches දෙක මකා දමන්න.
+- පහත දැක්වෙන සියල්ල මකා දමන්න: Git branches, Git tags, සහ Git remotes.
 
-This can be resolved by inserting a comma before the "and" or "or" in the final element in the list.
+මෙම තත්වය විසඳා ගැනීමට අවසන් අයිතමයට පෙර යොදන "සහ" හෝ "හෝ" යන ඒවාට පෙර කොමාවක් යොදන්න.
 
-> Delete the Git branches, tags, and remotes.
+> Git branches, tags, සහ remotes මකා දමන්න.
 
 > [!NOTE]\
-> Brand and project names can be capitalized in the description whenever applicable (e.g. use `A tool for interacting with a Git repository.` instead of ``A tool for interacting with a `git` repository.``).
+> සන්නාම නාමයන් හෝ ව්‍යාපෘති නාමයන් විස්තර කිරීමේදී, මුලකුර කැපිටල් අකුරක් ලෙසින් දැක්විය හැක. (උදා:- ```git` repository සමගින් වැඩ කළ හැකි මෙවලමකි.`` වෙනුවට, `Git repository සමගින් වැඩ කළ හැකි මෙවලමකි.` යන්න භාවිතා කරන්න.).
 
-### Special cases
+### විශේෂ අවස්ථා
 
 If a command performs irreversible changes to a filesystem or devices,
   write every example in a way that cannot be copy pasted thoughtlessly.
