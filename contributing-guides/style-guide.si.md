@@ -165,7 +165,7 @@ tldr --render ගොනුව/වෙත/tldr_page.md
 
 ### අවධාරණය කිරීම්
 
-*italics*, **boldface** හෝ වෙනත් හැඩගැන්වීම් ආකාර යෙදීමෙන් වලකින්න. These are reserved for client emphasis of placeholders.
+*italics*, **boldface** හෝ වෙනත් හැඩගැන්වීම් ආකාර යෙදීමෙන් වලකින්න. මේවා client වල අවධාරණය කිරීම් සඳහා ස්ථාපක වශයෙන් භාවිතා කෙරේ.
 
 ### Imperative Mood
 
@@ -206,60 +206,57 @@ When writing descriptions for command examples, **check for any grammatical erro
 > Git branches, tags, සහ remotes මකා දමන්න.
 
 > [!NOTE]\
-> සන්නාම නාමයන් හෝ ව්‍යාපෘති නාමයන් විස්තර කිරීමේදී, මුලකුර කැපිටල් අකුරක් ලෙසින් දැක්විය හැක. (උදා:- ```git` repository සමගින් වැඩ කළ හැකි මෙවලමකි.`` වෙනුවට, `Git repository සමගින් වැඩ කළ හැකි මෙවලමකි.` යන්න භාවිතා කරන්න.).
+> සන්නාම නාමයන් හෝ ව්‍යාපෘති නාමයන් විස්තර කිරීමේදී, මුලකුර කැපිටල් අකුරක් ලෙසින් දැක්විය හැක. (උදා:- `'git' repository සමගින් වැඩ කළ හැකි මෙවලමකි.` වෙනුවට, `Git repository සමගින් වැඩ කළ හැකි මෙවලමකි.` යන්න භාවිතා කරන්න.).
 
 ### විශේෂ අවස්ථා
 
-If a command performs irreversible changes to a filesystem or devices,
-  write every example in a way that cannot be copy pasted thoughtlessly.
-  For example, instead of `ddrescue --force --no-scrape /dev/sda /dev/sdb`
-  write `ddrescue --force --no-scrape {{/dev/sdX}} {{/dev/sdY}}`
-  and use the `{{/dev/sdXY}}` placeholder for *block devices* instead of `/dev/sda1`.
+විධානයක ක්‍රියාකාරීත්වය නැවත පිළිසකර නොහැකි මට්ටමේ හානියක්, ගොනු සැකසුම් පෙළ (filesystem) ට හෝ උපාංගයට සිදු කරයි නම්, සියලුම උදාහරණ වැඩිදුර නොසිතා එයින්ම පිටපත් කොට නැවත අලවා ධාවනය කළ නොහැකි ලෙසින් තැබිය යුතුය.
+උදාහරනයක් වශයෙන් `ddrescue --force --no-scrape /dev/sda /dev/sdb` වෙනුවට, `ddrescue --force --no-scrape {{/dev/sdX}} {{/dev/sdY}}` ලෙසින් ලියන්න.  `/dev/sda1` වෙනුවට `{{/dev/sdXY}}`  ස්ථාපකය *දත්ත ගබඩා කිරීමේ අතුරුමුහුණත් (block devices)* සඳහා, භාවිතා කරන්න.
 
-In general, placeholders should make it as intuitive as possible
-to figure out how to use the command and fill it in with values.
+සාමාන්‍යයෙන්, ස්ථාපක (placeholders) දැක්වීමේදී, විධානය සඳහා අවශ්‍ය අගයන් පුරවා ධාවනය කිරීමට වඩාත් පැහැදිලි වන පරිදි දැක්විය යුතුය.
 
-Acronym expansions (i.e. protocols, tools, etc) must not be translated unless there is a recognized native equivalent for them.
+ කෙටි යෙදුම් දීර්ඝ කොට දැක්වීමේදී,(උදා: protocols, tools, හා තවත්) ඒවා සඳහා අදාල භාෂා වල එම තේරුම ගෙන දෙන පරිවර්තන වචන ඇත්නම් පමණක් පරිවර්තනය කරන්න.
 
-Technical wording on description lines should use the `backtick` syntax.
-Use backticks on the following:
+විස්තර කරන පේලි වල තාක්ෂණික වචන සඳහා `backticks` භාවිත කරන්න.
+පහත ආකාරයේ දෑ සඳහා backticks භාවිත කරන්න:
 
-- Paths, e.g. `package.json`, `/etc/package.json`.
-- Extensions, e.g. `.dll`.
-- Commands, e.g. `ls`.
-- Standard streams: `stdout`, `stdin`, `stderr`. **Do not** use the full names (e.g. standard output).
-- Compression algorithms, e.g. `zip`, `7z`, `xz`.
+- මාර්ග (Paths), උදා. `package.json`, `/etc/package.json`.
+- යෙදවුම් දිගු (Extensions), උදා. `.dll`.
+- විධාන (Commands), උදා. `ls`.
+- ප්‍රධාන ආදාන හා ප්‍රතිදාන (Standard streams): `stdout`, `stdin`, `stderr`. සම්පූර්ණ නම් භාවිතා **නොකරන්න** (උදා. standard output).
+- හැකුළුම් ඇල්ගොරිතම (Compression algorithms), උදා. `zip`, `7z`, `xz`.
 
 When describing keycaps or a keyboard shortcut for a utility, use the same [keypress syntax](#keypress-syntax) as in example commands. Make sure to enclose it in backticks so that it is not invisible in markdown renderers (i.e. ``Print the last lines of a given file and keep reading it until `<Ctrl c>`:``).
 
-If a program requires root privileges to run and doesn't provide its own prompt for a password, prepend the command with `sudo` (e.g. `sudo apt update`).
+විධානයක් ක්‍රියාකරවීමේදී එයට root privileges අවශ්‍ය නම්, එම යෙදවුම මගින් මුරපදයක් (password) ඇසීමක් සිදු නොකරන විට, එම විධානයට පෙර `sudo` යන්න සමග යොදන්න. (උදා. `sudo apt update`)
 
-Avoid explaining general UNIX concepts that could apply to any command (i.e. relative/absolute paths, glob patterns/wildcards, special character escaping, program return values, ...)
+ඕනෑම විධානයකට භාවිත වන සාමාන්‍ය UNIX සංකල්පයන්, විස්තර කිරීමෙන් වලකින්න.(i.e. relative/absolute paths, glob patterns/wildcards, special character escaping, program return values, ...)
 
-When describing an environment variable for UNIX platforms, prepend the variable with a dollar sign and enclose it with backticks (`$VARIABLE_NAME`). For example: "Manage the `$JAVA_HOME` environment variable".
+UNIX පද්ධති වල environment variables දක්වන විට, එම variable එකට පෙර $ සංකේතය භාවිත කර, backticks භාවිතයෙන් එය ආවරණය කරන්න.  (`$VARIABLE_NAME`). 
+උදාහරණ වශයෙන්: "`$JAVA_HOME` environment variable එක කළමනාකරණය කරන්න.".
 
-When describing file formats, primarily use the brand name in plain text (e.g. JSON, SQLite), or use the file extension preceded by a dot, wrapped in backticks (e.g. `.txt`).
+ගොනු වර්ග (file formats) ගැන විස්තර කිරීමේදී, එම වර්ගයේ නම සාමාන්‍ය අකුරින් දැක්වීම (උදා. JSON, SQLite) හෝ ගොනු දිගුව (file extension) දැක්වීමේදී එයට පෙර තිතක් තබා backticks වලින් ආවරණය කරන්න.(උදා. `.txt`)
 
 If the command that is being described is part of an interactive mode, mention the word "interactive" in a previous example that enters said mode and mark the beginning of the description for the interactive commands with `[Interactive]`.
 Interactive mode can be defined as running commands within the command the page describes, and the prompt not having access to programs in $PATH.
 
-### Standardized Terms
+### ප්‍රමිතිගත කළ යෙදුම් (Standardized Terms)
 
-Some terms are used repeatedly throughout pages, and as such, should be standardized. These include:
+ඇතැම් යෙදුම් නැවත නැවතත් පිටු වල යෙදෙන බැවින්, ඒවා එකම ප්‍රමිතියෙන් දැක්විය යුතුය. මේවාට පහත දෑ අයත් වේ:
 
-| Term | Standard | Explanation |
-|---|---|---|
-| Regular expression | `` `regex` `` | `regex` defines a match pattern given a string of characters (https://en.wikipedia.org/wiki/Regular_expression). |
-| Glob pattern | `` `glob` `` | `glob` defines a match pattern given a string of characters (https://en.wikipedia.org/wiki/Glob_(programming)). |
-| Standard input | `` `stdin` ``
-| Standard output | `` `stdout` ``
-| Standard error | `` `stderr` ``
+| යෙදුම              | ප්‍රමිතිය       | විස්තරය                                                                                                                |
+|--------------------+----------------+------------------------------------------------------------------------------------------------------------------------|
+| Regular expression | `` `regex` ``  | `regex` වචන පෙළක (string) ඇති රටාවන් හඳුනා ගැනීමට භාවිත වේ. (https://en.wikipedia.org/wiki/Regular_expression) |
+| Glob pattern       | `` `glob` ``   | `glob` වචන පෙළක (string) ඇති රටාවන් හඳුනා ගැනීමට භාවිත වේ. (https://en.wikipedia.org/wiki/Regular_expression)  |
+| Standard input     | `` `stdin` ``  |                                                                                                                        |
+| Standard output    | `` `stdout` `` |                                                                                                                        |
+| Standard error     | `` `stderr` `` |                                                                                                                        |
 
 ## ශීර්ෂය
 
-### Program description
+### යෙදවුම් පිලිබඳ විස්තර (Program description)
 
-- Avoid using the page title in the description (e.g. use `A sketching and painting program designed for digital artists` instead of `Krita is a sketching and painting program designed for digital artists`)
+- විස්තරය තුල, පිටුවේ මාතෘකාව දැක්වීමෙන් වලකින්න. (e.g. use `A sketching and painting program designed for digital artists` instead of `Krita is a sketching and painting program designed for digital artists`)
 - If the program name differs from its executable name, it can be named at the start of the heading (e.g. `rg` and Ripgrep).
 - Avoid mentioning that the program is used on the command-line (e.g. use `Ripgrep, a recursive line-oriented search tool` instead of `Ripgrep, a recursive line-oriented CLI search tool`).
 
