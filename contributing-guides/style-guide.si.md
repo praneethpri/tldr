@@ -244,13 +244,14 @@ Interactive mode can be defined as running commands within the command the page 
 
 ඇතැම් යෙදුම් නැවත නැවතත් පිටු වල යෙදෙන බැවින්, ඒවා එකම ප්‍රමිතියෙන් දැක්විය යුතුය. මේවාට පහත දෑ අයත් වේ:
 
-| යෙදුම              | ප්‍රමිතිය       | විස්තරය                                                                                                                |
-|--------------------+----------------+------------------------------------------------------------------------------------------------------------------------|
-| Regular expression | `` `regex` ``  | `regex` වචන පෙළක (string) ඇති රටාවන් හඳුනා ගැනීමට භාවිත වේ. (https://en.wikipedia.org/wiki/Regular_expression) |
-| Glob pattern       | `` `glob` ``   | `glob` වචන පෙළක (string) ඇති රටාවන් හඳුනා ගැනීමට භාවිත වේ. (https://en.wikipedia.org/wiki/Regular_expression)  |
-| Standard input     | `` `stdin` ``  |                                                                                                                        |
-| Standard output    | `` `stdout` `` |                                                                                                                        |
-| Standard error     | `` `stderr` `` |                                                                                                                        |
+| යෙදුම | ප්‍රමිතිය | විස්තරය |
+|---|---|---|
+| Regular expression | `` `regex` `` | `regex` වචන පෙළක (string) ඇති රටාවන් හඳුනා ගැනීමට භාවිත වේ. (https://en.wikipedia.org/wiki/Regular_expression). |
+| Glob pattern | `` `glob` `` | `glob` වචන පෙළක (string) ඇති රටාවන් හඳුනා ගැනීමට භාවිත වේ. (https://en.wikipedia.org/wiki/Glob_(programming)) |
+| Standard input | `` `stdin` ``
+| Standard output | `` `stdout` ``
+| Standard error | `` `stderr` ``
+| Dry run | Simulate
 
 ## ශීර්ෂය
 
