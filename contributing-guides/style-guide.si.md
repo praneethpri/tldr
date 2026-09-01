@@ -257,9 +257,9 @@ Interactive mode can be defined as running commands within the command the page 
 
 ### යෙදවුම් පිලිබඳ විස්තර (Program description)
 
-- විස්තරය තුල, පිටුවේ මාතෘකාව දැක්වීමෙන් වලකින්න. (e.g. use `A sketching and painting program designed for digital artists` instead of `Krita is a sketching and painting program designed for digital artists`)
-- If the program name differs from its executable name, it can be named at the start of the heading (e.g. `rg` and Ripgrep).
-- Avoid mentioning that the program is used on the command-line (e.g. use `Ripgrep, a recursive line-oriented search tool` instead of `Ripgrep, a recursive line-oriented CLI search tool`).
+- විස්තරය තුල, පිටුවේ මාතෘකාව දැක්වීමෙන් වලකින්න. (උදා.  `Krita යනු ඩිජිටල් සිත්තරුන් සඳහා ඇඳීමට සහ පින්තාරු කිරීමට භාවිතා කරන යෙදුමකි.` වෙනුවට `ඩිජිටල් සිත්තරුන් සඳහා ඇඳීමට සහ පින්තාරු කිරීමට භාවිතා කරන යෙදුමකි.` යන්න භාවිතා කරන්න.)
+- යෙදුමේ නාමය (program name) හා ධාවක නාමය (executable name) එකිනෙකට වෙනස් නම්, එය මාතෘකාවල සඳහන් කළ හැක. (උදා:- `rg` සහ Ripgrep)
+- මෙය command-line එකෙහි භාවිතා වන යෙදුමක් බව වෙනම නොදැක්විය යුතුය. (e.g. use `Ripgrep, a recursive line-oriented search tool` instead of `Ripgrep, a recursive line-oriented CLI search tool`).
 
 For example, when writing documentation for `cd`, a tool to check out and work on a specific directory in the Terminal or Command Prompt, **do not** write a lengthy description such as:
 
@@ -273,35 +273,36 @@ It should instead be simplified to make it easier for everyone to read:
 > Change the current working directory.
 ```
 
-### More information links
+### වැඩිදුර විස්තර සබැඳි
 
-- On the `More information` link line, provide a direct link to documentation that instructs on how to use the command. We prefer linking to the author's provided documentation but when not available or very lacking in information, use <https://manned.org> as the default fallback for all platforms
-(except `osx` and BSD platforms other than FreeBSD).
-If there is no documentation page to be found, you can link to the author's website or a third party tutorial.
-- Keep the more information link short. Cut out redundant text if possible. For example use https://manned.org/partclone instead of https://manned.org/man/partclone.8 unless there are two different manpages for a command across distributions/platforms i.e. `command.1` and `command.8`.
+- `වැඩිදුර විස්තර` සබැඳියට, එම විධානය භාවිත කළ හැකි ආකාර දැක්වෙන ලේඛන වලට යා හැකි, සෘජු සබැඳියක් දක්වන්න. එම යෙදුමේ නිර්මාතෘ විසින් සම්පාදිත ලේඛන ඇත්නම්, ඒවා වෙත සබැඳිය යොමු කිරීම සුදුසු වේ.  එම ලේඛන අසම්පූර්ණ නම්, <https://manned.org> යන්න සියළුම පද්ධති සඳහා පොදුවේ යොදන්න.
+(FreeBSD නොවන වෙනත් BSD Platforms හෝ `osx` නොවන).
+මෙම විධාන සඳහා ලේඛන සොයා ගත නොහැකි නම්, එහි නිර්මාතෘ වරයාගේ වෙබ් අඩවිය හෝ තුන්වන පාර්ශවයකින් නිර්මිත ඉගෙනුම් මාලාවක් (tutorial) , සබැඳියට යෙදිය හැකිය.
+- වැඩිදුර විස්තර සබැඳි කෙටියෙන් තබන්න. අනවශ්‍ය දෑ ඉවත් කරන්න. උදාහරණ වශයෙන්, https://manned.org/man/partclone.8 වෙනුවට, එවැනි පිටු දෙකක් හෝ වැඩියෙන් පද්ධති (platforms) අතර නොපවතී නම්, https://manned.org/partclone ලෙස භාවිතා කරන්න. (උදා. `command.1` සහ `command.8`)
 
-- For `osx`: Apple distributes the built-in man pages [in Xcode](https://developer.apple.com/documentation/os/reading_unix_manual_pages).
-For commands documented there, we recommend using <https://keith.github.io/xcode-man-pages/>, an HTML export of all Apple's man pages bundled with Xcode.
+- `osx` සඳහා: Apple විසින් man pages [Xcode හි](https://developer.apple.com/documentation/os/reading_unix_manual_pages) ම දක්වා ඇත.
+එහි ඇති විධාන වලට, <https://keith.github.io/xcode-man-pages/> භාවිතය නිර්දේශ කෙරේ. Xcode හි Apple man pages වල HTML වලට පරිවර්තනය කොට අන්තර්ගත කර ඇත.
 
-> [!IMPORTANT]
-> All links must be enclosed inside angular brackets (`<` and `>`)  for proper rendering in clients.
+> [!වැදගත්]
+> client වල නිවැරදිව පෙන්වීම සඳහා, සියළු සබැඳි angular brackets වලින් වටකොට තැබිය යුතුය. (`<` සහ `>`)
 
-- It is suggested to use a more information link with English content in both translations and English pages. That's because the links can eventually change, but the translations are often out of sync with the English pages.
+- වැඩිදුර තොරතුරු දැක්වීමේ සබැඳි, ඉංග්‍රීසි අනුවාදය හා පරිවර්තිත අනුවාදය යන දෙකෙහිදීම, ඉංග්‍රීසි පිටුව වෙත යොමු කිරීම වඩාත් සුදුසු වේ. මන්ද යත්, ඉංග්‍රීසි අනුවාද පරිවර්තිත අනුවාද වලට වඩා ඉක්මනින් අළුත් වන බැවිනි.
 
-#### Versioned links
+#### අනුවාදිත සබැඳි (Versioned links)
 
-When a utility or distribution has versioned links for the packages, link to the most recent version of documentation (i.e. `latest`) or none if the website automatically redirects to the latest version of the documentation.
+යෙදුමක හෝ මෙවලමක අනුවාදිත (versions) පවතින විට, වඩාත්ම අළුත් අනුවාදයට සබැඳිය යොමු කිරීම (උදා. `latest`) හෝ වෙබ් අඩවිය විසින් අලුත්ම version  එකට යොමු කෙරෙන්නේ නම්, එය වෙතට සබැඳිය යොමු කරන්න.
 
-For example, use:
+උදාහරණ වශයෙන් :
 
-- <https://manpages.debian.org/latest/apt/apt.8.html> instead of <https://manpages.debian.org/bookworm/apt/apt.8.en.html>.
-- <https://docs.aws.amazon.com/cdk/latest/guide/cli.html> instead of <https://docs.aws.amazon.com/cdk/v2/guide/cli.html>.
+- <https://manpages.debian.org/bookworm/apt/apt.8.en.html> වෙනුවට <https://manpages.debian.org/latest/apt/apt.8.html>.
+- <https://docs.aws.amazon.com/cdk/v2/guide/cli.html> වෙනුවට <https://docs.aws.amazon.com/cdk/latest/guide/cli.html>.
 
-#### Links with locales
+භාවිත කරන්න.
 
-When linking pages to websites that have locale settings like the Microsoft Learn links, remove the locale from the address if the website will automatically redirect to the reader's preferred locale setting.
-For example, Use <https://learn.microsoft.com/windows-server/administration/windows-commands/cd> instead of
-<https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cd>.
+#### ප්‍රාදේශිකයන් සහිත සබැඳි (Links with locales)
+
+වෙබ් අඩවියකට සබැඳියන් දක්වන විට, Microsoft Learn links වැනි ප්‍රාදේශික සැකසුම් (locale settings) ඇති විට, වෙබ් අඩවිය විසින් ස්වයංක්‍රීයව එයට යොමු කෙරේ නම්, ඒවා සබැඳියේ දැක්වීම වලක්වන්න.
+උදාහරණ වශයෙන්, <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cd> වෙනුවට <https://learn.microsoft.com/windows-server/administration/windows-commands/cd> භාවිත කරන්න.
 
 ### See also section
 
@@ -323,7 +324,7 @@ For example, Use <https://learn.microsoft.com/windows-server/administration/wind
 > Some subcommands such as `commit`, `add`, `branch`, `switch`, `push`, etc. have their own usage documentation.
 ```
 
-#### Heading order
+#### මාතෘකා පිළිවෙල
 
 The heading should adhere to the following order:
 
